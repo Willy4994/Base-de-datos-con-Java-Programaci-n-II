@@ -1,0 +1,11 @@
+com/umg/tienda/modelo/Cliente.class
+com/umg/tienda/modelo/Factura.class
+com/umg/tienda/modelo/Producto.class
+com/umg/tienda/modelo/Persona.class
+com/umg/tienda/modelo/Empleado.class
+com/umg/tienda/modelo/Marca.class
+com/umg/tienda/modelo/Puesto.class
+com/umg/tienda/modelo/DetalleFactura.class
+com/umg/tienda/conexion/ConexionBD.class
+com/umg/tienda/Main.class
+com/umg/tienda/dao/EmpleadoDAO.class

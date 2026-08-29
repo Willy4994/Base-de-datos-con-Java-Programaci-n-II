@@ -1,0 +1,11 @@
+/Users/willi/Downloads/TiendaJDBC_POO_WilliHernandez/src/main/java/com/umg/tienda/Main.java
+/Users/willi/Downloads/TiendaJDBC_POO_WilliHernandez/src/main/java/com/umg/tienda/conexion/ConexionBD.java
+/Users/willi/Downloads/TiendaJDBC_POO_WilliHernandez/src/main/java/com/umg/tienda/dao/EmpleadoDAO.java
+/Users/willi/Downloads/TiendaJDBC_POO_WilliHernandez/src/main/java/com/umg/tienda/modelo/Cliente.java
+/Users/willi/Downloads/TiendaJDBC_POO_WilliHernandez/src/main/java/com/umg/tienda/modelo/DetalleFactura.java
+/Users/willi/Downloads/TiendaJDBC_POO_WilliHernandez/src/main/java/com/umg/tienda/modelo/Empleado.java
+/Users/willi/Downloads/TiendaJDBC_POO_WilliHernandez/src/main/java/com/umg/tienda/modelo/Factura.java
+/Users/willi/Downloads/TiendaJDBC_POO_WilliHernandez/src/main/java/com/umg/tienda/modelo/Marca.java
+/Users/willi/Downloads/TiendaJDBC_POO_WilliHernandez/src/main/java/com/umg/tienda/modelo/Persona.java
+/Users/willi/Downloads/TiendaJDBC_POO_WilliHernandez/src/main/java/com/umg/tienda/modelo/Producto.java
+/Users/willi/Downloads/TiendaJDBC_POO_WilliHernandez/src/main/java/com/umg/tienda/modelo/Puesto.java
