@@ -1,41 +1,6 @@
 package com.umg.tienda.dao;
-
-import com.umg.tienda.conexion.ConexionBD;
-import com.umg.tienda.modelo.Cliente;
-
-import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.SQLException;
-
+import com.umg.tienda.conexion.ConexionBD; import com.umg.tienda.modelo.Cliente; import java.sql.*; import java.util.*;
 public class ClienteDAO {
-
-    public boolean insertar(Cliente cliente) {
-
-        String sql = "INSERT INTO clientes "
-                   + "(nit, nombre, apellidos, email) "
-                   + "VALUES (?, ?, ?, ?)";
-
-        try (
-            Connection conexion = ConexionBD.obtenerConexion();
-            PreparedStatement ps = conexion.prepareStatement(sql)
-        ) {
-
-            ps.setString(1, cliente.getNit());
-            ps.setString(2, cliente.getNombre());
-            ps.setString(3, cliente.getApellidos());
-            ps.setString(4, cliente.getEmail());
-
-            ps.executeUpdate();
-
-            return true;
-
-        } catch (SQLException e) {
-
-            System.out.println(
-                "Error al registrar cliente: " + e.getMessage()
-            );
-
-            return false;
-        }
-    }
+ public List<Cliente> listar() throws SQLException {List<Cliente> l=new ArrayList<>();try(Connection c=ConexionBD.obtenerConexion();PreparedStatement p=c.prepareStatement("SELECT id_cliente,nit,nombre,apellidos,email FROM clientes ORDER BY id_cliente DESC");ResultSet r=p.executeQuery()){while(r.next())l.add(new Cliente(r.getInt(1),r.getString(2),r.getString(3),r.getString(4),r.getString(5)));}return l;}
+ public void insertar(Cliente x)throws SQLException{try(Connection c=ConexionBD.obtenerConexion();PreparedStatement p=c.prepareStatement("INSERT INTO clientes(nit,nombre,apellidos,email) VALUES(?,?,?,?)")){p.setString(1,x.getNit());p.setString(2,x.getNombre());p.setString(3,x.getApellidos());p.setString(4,x.getEmail());p.executeUpdate();}}
 }

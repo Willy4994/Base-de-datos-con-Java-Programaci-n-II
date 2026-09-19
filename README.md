@@ -1,21 +1,32 @@
-# Tienda JDBC + POO
+# Tienda MVC con Bootstrap
 
-Proyecto Java basado en el diagrama Entidad-Relación de 7 tablas.
+Proyecto académico desarrollado en Java para demostrar arquitectura **Modelo–Vista–Controlador (MVC)**, persistencia con **JDBC/MySQL** e interfaces responsivas con **Bootstrap**.
 
-## Requisitos
-- Java 17 o superior
-- Maven
-- MySQL 8 o superior
+## Módulos implementados
+- Marcas: registro y visualización.
+- Productos: registro y visualización, asociados a una marca.
+- Clientes: registro y visualización.
 
-## Ejecución
-1. Ejecute `sql/tienda.sql` en MySQL.
-2. Abra `ConexionBD.java`.
-3. Cambie `TU_PASSWORD` por la contraseña de su usuario `root`.
-4. Desde la carpeta del proyecto ejecute:
-   ```bash
-   mvn clean compile
-   ```
-5. Ejecute la clase `com.umg.tienda.Main` desde su IDE.
+## Arquitectura
+- **Modelo:** clases Java en `com.umg.tienda.modelo`.
+- **Acceso a datos:** DAO en `com.umg.tienda.dao`.
+- **Controladores:** Servlets en `com.umg.tienda.controlador`.
+- **Vistas:** JSP dentro de `src/main/webapp/WEB-INF/views`.
 
-## Resultado esperado
-La consola debe mostrar los 3 empleados insertados en la base de datos.
+## Tecnologías
+Java 17, Maven, Jakarta Servlet/JSP, JDBC, MySQL y Bootstrap 5.
+
+## Cómo ejecutar
+1. Ejecutar `sql/tienda.sql` en MySQL.
+2. Revisar usuario y contraseña en `ConexionBD.java` (por defecto: `root` / `Root1234!`).
+3. Abrir el proyecto Maven en NetBeans.
+4. Configurar Apache Tomcat 10.1+ como servidor.
+5. Ejecutar **Clean and Build** y luego **Run**.
+6. Abrir la aplicación y navegar entre Marcas, Productos y Clientes.
+
+> Si tu contraseña de MySQL es distinta, cambia `PASSWORD` en `src/main/java/com/umg/tienda/conexion/ConexionBD.java`.
+
+## Video demostrativo
+**Link del video:** PEGAR_AQUI_EL_ENLACE_DEL_VIDEO
+
+Duración máxima solicitada: 2 minutos.
