@@ -25,5 +25,5 @@ Java 17, Maven, Jakarta Servlet/JSP, JDBC, MySQL y Bootstrap 5.
 6. Abrir la aplicación y navegar entre Marcas, Productos y Clientes.
 
 ## Video demostrativo
-**Link del video:** 
+**Link del video:** https://drive.google.com/drive/folders/1pYXbrgEZ1IAhuWy0zRfHEmXlFYCB_oT4?usp=sharing 
 
